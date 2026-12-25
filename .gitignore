@@ -1,5 +1,6 @@
 # Java / Maven build output
 backend/target/
+backend/data/
 backend/*.log
 .mvn/
 *.class

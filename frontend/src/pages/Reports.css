@@ -1,0 +1,43 @@
+.reports-page { max-width: 600px; margin: 0 auto; padding: 20px; }
+
+.reports-selector {
+  background: #fff; border: 1px solid var(--color-border); border-radius: 14px;
+  padding: 14px 16px; margin-bottom: 16px; box-shadow: var(--shadow-card);
+}
+.reports-selector label { display: block; font-size: 11px; color: var(--color-text-muted); margin-bottom: 6px; }
+.reports-selector select {
+  width: 100%; border: 1px solid var(--color-border); border-radius: 10px; padding: 10px;
+  font-size: 14px; background: #F9FAFC; outline: none;
+}
+
+.reports-summary {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 16px;
+}
+.reports-summary div {
+  background: #fff; border: 1px solid var(--color-border); border-radius: 14px;
+  padding: 14px; text-align: center; box-shadow: var(--shadow-card);
+}
+.reports-summary span { display: block; font-size: 11px; color: var(--color-text-muted); margin-bottom: 4px; }
+.reports-summary strong { font-size: 16px; color: var(--color-text); }
+.reports-summary strong.income { color: var(--color-success); }
+.reports-summary strong.expense { color: var(--color-danger); }
+
+.reports-actions { display: flex; gap: 12px; margin-bottom: 24px; }
+.reports-actions .magnetic-button { flex: 1; }
+.reports-csv-btn {
+  flex: 1; background: #fff; border: 1px solid var(--color-primary); color: var(--color-primary);
+  border-radius: 999px; font-weight: 600; cursor: pointer; font-size: 14px;
+}
+
+.reports-preview h2 { font-size: 15px; margin: 0 0 12px; color: var(--color-text); }
+.reports-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 8px; }
+.reports-list li {
+  display: flex; justify-content: space-between; align-items: center;
+  background: #fff; border: 1px solid var(--color-border); border-radius: 12px; padding: 12px 14px;
+}
+.reports-list-category { display: block; font-size: 13px; font-weight: 600; color: var(--color-text); }
+.reports-list-date { display: block; font-size: 11px; color: var(--color-text-muted); }
+.reports-list li .income { color: var(--color-success); font-weight: 600; }
+.reports-list li .expense { color: var(--color-danger); font-weight: 600; }
+
+.empty-state { color: var(--color-text-muted); text-align: center; padding: 20px 0; font-size: 13px; }
