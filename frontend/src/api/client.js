@@ -54,7 +54,12 @@ export async function apiFetch(path, options = {}) {
   try {
     response = await fetch(`${BASE_URL}${path}`, { ...options, headers });
   } catch {
-    throw new Error("Unable to connect to FinSync server. Please make sure the backend is running on port 8080.");
+    const isRemote = BASE_URL && /^https?:\/\//i.test(BASE_URL) && !/localhost|127\.0\.0\.1/.test(BASE_URL);
+    throw new Error(
+      isRemote
+        ? `Unable to reach the FinSync cloud backend (${BASE_URL}). The Render server may be sleeping or rate-limited — please wake/redeploy it on Render and try again in a minute.`
+        : "Unable to connect to the local FinSync server. Please make sure the backend is running on port 8080."
+    );
   }
 
   if (response.status === 204) return null;
